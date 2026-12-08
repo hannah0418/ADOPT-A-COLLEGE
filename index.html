@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adopt-A-College Christmas Challenge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="stage.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">✳</span><span>CHRISTMAS <b>MEMORIES</b></span></a>
+    <nav><a href="#journey">The Journey</a><a href="#memories">Memories</a></nav>
+    <a class="header-cta" href="#journey">Explore the years <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A CHRISTMAS JOURNEY THROUGH TIME <span></span></p>
+        <h1>ADOPT-A-COLLEGE<br><em>CHRISTMAS CHALLENGE</em></h1>
+        <p class="hero-subtitle">Remember when Christmas felt like magic?</p>
+        <p class="hero-description">Travel back to 2010–2019 and rediscover the songs, station IDs, photographs, and little moments that made the holidays unforgettable.</p>
+        <a class="gold-button" href="#journey">ENTER THE MEMORY LANE <span>↓</span></a>
+        <div class="hero-note"><span class="note-star">✦</span> TEN YEARS. COUNTLESS MEMORIES. ONE CHRISTMAS SPIRIT.</div>
+      </div>
+      <div class="hero-art">
+        <div class="photo-frame hero-photo">
+          <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1100&q=85" alt="Warm Christmas tree lights" />
+          <span class="photo-caption">the magic lives on</span>
+        </div>
+        <div class="ornament ornament-one">✳</div>
+        <div class="ornament ornament-two">✦</div>
+        <div class="stamp">EST.<br><b>2010</b></div>
+      </div>
+      <div class="hero-bottom">SCROLL TO UNWRAP THE MEMORIES <span>↓</span></div>
+    </section>
+
+    <section class="year-section section-wrap" id="journey">
+      <div class="section-heading">
+        <p class="eyebrow dark">CHOOSE YOUR DESTINATION</p>
+        <h2>The Christmas <em>Time Machine</em></h2>
+        <p>Pick a year and step back into the Christmas you remember.</p>
+      </div>
+      <div class="year-grid" id="yearGrid" aria-label="Choose a year"></div>
+      <div class="selected-year-note">✦ SELECTED MEMORY: <strong id="selectedYearLabel">2015</strong> ✦</div>
+    </section>
+
+    <section class="memory-section" id="memories">
+      <div class="section-wrap">
+        <div class="memory-heading">
+          <div>
+            <h2 id="memoryTitle">Christmas in 2015</h2>
+            <p id="videoTitle"></p>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="stage-photos" id="stagePhotos" aria-hidden="true"></div>
+          <video id="memoryVideo" controls playsinline preload="metadata"></video>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <div class="closing-star">✳</div>
+      <h2>Christmas is a <em>feeling.</em></h2>
+      <p>Maybe the years have passed, but the warmth, the songs, and the memories will always have a place in our hearts.</p>
+      <span class="closing-signoff">May we never outgrow the magic of Christmas. ✦</span>
+    </section>
+  </main>
+
+  <footer><span>✳ &nbsp; ADOPT-A-COLLEGE CHRISTMAS CHALLENGE</span><span>2010 — 2019 · MADE WITH CHRISTMAS SPIRIT</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
